@@ -1,0 +1,208 @@
+{
+  "skillCategories": [
+    {
+      "id": "textiles",
+      "name": "Textiles & Fabrics",
+      "description": "Traditional textile arts and fabric production",
+      "icon": "🧵",
+      "skills": [
+        {
+          "id": "block-printing",
+          "name": "Block Printing",
+          "description": "Traditional hand-block printing techniques including Bagru, Sanganeri, and Ajrakh",
+          "regions": [
+            { "state": "Rajasthan", "cities": ["Jaipur", "Bagru", "Sanganer"], "coordinates": { "lat": 26.9124, "lng": 75.7873 } },
+            { "state": "Gujarat", "cities": ["Ahmedabad", "Kutch"], "coordinates": { "lat": 23.0225, "lng": 72.5714 } }
+          ],
+          "demand": "high",
+          "averageSalary": "₹25,000 - ₹50,000",
+          "artisanCount": 1250
+        },
+        {
+          "id": "natural-dyes",
+          "name": "Natural Dyes",
+          "description": "Traditional dyeing techniques using natural materials and plant-based colors",
+          "regions": [
+            { "state": "Rajasthan", "cities": ["Jaipur", "Jodhpur"], "coordinates": { "lat": 26.2389, "lng": 73.0243 } },
+            { "state": "Tamil Nadu", "cities": ["Madurai", "Kanchipuram"], "coordinates": { "lat": 9.9252, "lng": 78.1198 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹20,000 - ₹40,000",
+          "artisanCount": 890
+        },
+        {
+          "id": "embroidery",
+          "name": "Embroidery",
+          "description": "Various traditional embroidery styles including Kutch, Chikankari, and Phulkari",
+          "regions": [
+            { "state": "Gujarat", "cities": ["Kutch", "Ahmedabad"], "coordinates": { "lat": 23.7338, "lng": 69.8597 } },
+            { "state": "Uttar Pradesh", "cities": ["Lucknow"], "coordinates": { "lat": 26.8467, "lng": 80.9462 } },
+            { "state": "Punjab", "cities": ["Amritsar", "Patiala"], "coordinates": { "lat": 31.6340, "lng": 74.8723 } }
+          ],
+          "demand": "high",
+          "averageSalary": "₹22,000 - ₹45,000",
+          "artisanCount": 2100
+        }
+      ]
+    },
+    {
+      "id": "pottery",
+      "name": "Pottery & Ceramics",
+      "description": "Traditional pottery and ceramic arts",
+      "icon": "🏺",
+      "skills": [
+        {
+          "id": "blue-pottery",
+          "name": "Blue Pottery",
+          "description": "Traditional Turko-Persian art form of blue pottery",
+          "regions": [
+            { "state": "Rajasthan", "cities": ["Jaipur"], "coordinates": { "lat": 26.9124, "lng": 75.7873 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹18,000 - ₹35,000",
+          "artisanCount": 450
+        },
+        {
+          "id": "terracotta",
+          "name": "Terracotta",
+          "description": "Traditional clay pottery and sculpture making",
+          "regions": [
+            { "state": "West Bengal", "cities": ["Kolkata", "Bishnupur"], "coordinates": { "lat": 22.9868, "lng": 87.8550 } },
+            { "state": "Tamil Nadu", "cities": ["Chennai", "Madurai"], "coordinates": { "lat": 13.0827, "lng": 80.2707 } }
+          ],
+          "demand": "high",
+          "averageSalary": "₹15,000 - ₹30,000",
+          "artisanCount": 1200
+        }
+      ]
+    },
+    {
+      "id": "woodwork",
+      "name": "Woodwork & Carving",
+      "description": "Traditional woodworking and carving arts",
+      "icon": "🪵",
+      "skills": [
+        {
+          "id": "wood-carving",
+          "name": "Wood Carving",
+          "description": "Traditional wood carving techniques and furniture making",
+          "regions": [
+            { "state": "Uttar Pradesh", "cities": ["Saharanpur", "Lucknow"], "coordinates": { "lat": 29.9640, "lng": 77.5469 } },
+            { "state": "Karnataka", "cities": ["Mysore", "Bangalore"], "coordinates": { "lat": 12.2958, "lng": 76.6394 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹20,000 - ₹40,000",
+          "artisanCount": 750
+        },
+        {
+          "id": "channapatna-toys",
+          "name": "Channapatna Toys",
+          "description": "Traditional lacquered wooden toys from Karnataka",
+          "regions": [
+            { "state": "Karnataka", "cities": ["Channapatna", "Bangalore"], "coordinates": { "lat": 12.6504, "lng": 77.2140 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹16,000 - ₹32,000",
+          "artisanCount": 320
+        }
+      ]
+    },
+    {
+      "id": "painting",
+      "name": "Painting & Art",
+      "description": "Traditional painting and folk art forms",
+      "icon": "🎨",
+      "skills": [
+        {
+          "id": "madhubani",
+          "name": "Madhubani Painting",
+          "description": "Traditional folk paintings from the Mithila region",
+          "regions": [
+            { "state": "Bihar", "cities": ["Madhubani", "Darbhanga"], "coordinates": { "lat": 26.3539, "lng": 86.0747 } }
+          ],
+          "demand": "high",
+          "averageSalary": "₹20,000 - ₹45,000",
+          "artisanCount": 680
+        },
+        {
+          "id": "pattachitra",
+          "name": "Pattachitra Painting",
+          "description": "Traditional cloth-based scroll painting from Odisha",
+          "regions": [
+            { "state": "Odisha", "cities": ["Puri", "Bhubaneswar"], "coordinates": { "lat": 20.2961, "lng": 85.8245 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹18,000 - ₹38,000",
+          "artisanCount": 420
+        }
+      ]
+    },
+    {
+      "id": "jewelry",
+      "name": "Jewelry & Metalwork",
+      "description": "Traditional jewelry making and metalworking arts",
+      "icon": "💎",
+      "skills": [
+        {
+          "id": "kundan-jewelry",
+          "name": "Kundan Jewelry",
+          "description": "Traditional Indian jewelry making with precious stones and gold foil",
+          "regions": [
+            { "state": "Rajasthan", "cities": ["Jaipur", "Jodhpur"], "coordinates": { "lat": 26.9124, "lng": 75.7873 } },
+            { "state": "Delhi", "cities": ["New Delhi", "Old Delhi"], "coordinates": { "lat": 28.6139, "lng": 77.2090 } }
+          ],
+          "demand": "high",
+          "averageSalary": "₹35,000 - ₹70,000",
+          "artisanCount": 680
+        },
+        {
+          "id": "filigree-work",
+          "name": "Filigree Work",
+          "description": "Delicate metalwork creating intricate patterns with fine wires",
+          "regions": [
+            { "state": "Odisha", "cities": ["Cuttack", "Bhubaneswar"], "coordinates": { "lat": 20.2961, "lng": 85.8245 } },
+            { "state": "West Bengal", "cities": ["Kolkata"], "coordinates": { "lat": 22.9868, "lng": 87.8550 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹25,000 - ₹50,000",
+          "artisanCount": 420
+        }
+      ]
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo & Cane Work",
+      "description": "Traditional bamboo and cane craftwork",
+      "icon": "🎋",
+      "skills": [
+        {
+          "id": "bamboo-craft",
+          "name": "Bamboo Craft",
+          "description": "Traditional bamboo weaving and furniture making",
+          "regions": [
+            { "state": "Assam", "cities": ["Guwahati", "Jorhat"], "coordinates": { "lat": 26.1445, "lng": 91.7362 } },
+            { "state": "Tripura", "cities": ["Agartala"], "coordinates": { "lat": 23.8315, "lng": 91.2862 } }
+          ],
+          "demand": "medium",
+          "averageSalary": "₹18,000 - ₹35,000",
+          "artisanCount": 890
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "totalArtisans": 12450,
+    "totalSkills": 15,
+    "averageSalary": "₹28,500",
+    "topRegions": [
+      { "state": "Rajasthan", "artisanCount": 3450, "percentage": 27.7 },
+      { "state": "Gujarat", "artisanCount": 2890, "percentage": 23.2 },
+      { "state": "Tamil Nadu", "artisanCount": 1920, "percentage": 15.4 },
+      { "state": "Uttar Pradesh", "artisanCount": 1680, "percentage": 13.5 },
+      { "state": "Karnataka", "artisanCount": 1470, "percentage": 11.8 },
+      { "state": "West Bengal", "artisanCount": 890, "percentage": 7.1 },
+      { "state": "Odisha", "artisanCount": 650, "percentage": 5.2 }
+    ]
+  }
+}
+
