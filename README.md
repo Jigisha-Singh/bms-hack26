@@ -1,12 +1,5 @@
 # BharatLink: Rural Skill-to-Work Network
 
-### Built by **Team Innovinkers**  
-**Members:**  
--  Aakashsingh Rajput (Team Lead – Backend & Integration)  
--  Jigisha Singh (Frontend & UI/UX)  
--  Shachi Pradhan (Voice Interface & Data Handling)
-
----
 
 ## Project Overview
 
